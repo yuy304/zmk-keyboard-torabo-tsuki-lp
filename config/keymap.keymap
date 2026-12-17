@@ -140,11 +140,11 @@
 
         num_and_func {
             bindings = <
-&trans  &none   &none    &none    &none    &none                   &none   &none         &none         &none         &none          &none
-&none   &kp F9  &kp F10  &kp F11  &kp F12  &none                   &none   &kp N7        &kp N8        &kp N9        &none          &none
-&trans  &kp F5  &kp F6   &kp F7   &kp F8   &none   &none   &none   &none   &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp MINUS      &kp SLASH
-&trans  &kp F1  &kp F2   &kp F3   &kp F4   &none   &none   &none   &kp N0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp LS(MINUS)  &kp LS(APOS)
-&trans  &trans  &trans   &trans   &trans   &trans  &trans  &trans  &kp N0  &trans        &trans        &trans        &trans         &trans
+&trans  &none   &none    &none    &none    &none                   &none   &none         &none         &none         &none         &none
+&none   &kp F9  &kp F10  &kp F11  &kp F12  &none                   &none   &kp N7        &kp N8        &kp N9        &none         &none
+&trans  &kp F5  &kp F6   &kp F7   &kp F8   &none   &none   &none   &none   &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp MINUS     &kp SLASH
+&trans  &kp F1  &kp F2   &kp F3   &kp F4   &none   &none   &none   &kp N0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp LS(SEMI)  &kp LS(APOS)
+&trans  &trans  &trans   &trans   &trans   &trans  &trans  &trans  &kp N0  &trans        &trans        &trans        &trans        &trans
             >;
         };
 
